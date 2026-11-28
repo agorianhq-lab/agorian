@@ -49,28 +49,29 @@
  ],
  "colours": {
   "light": {
-   "bg": "#F4F8F2",
+   "bg": "#F8F6EF",
    "surface": "#FFFFFF",
    "ink": "#17221D",
    "muted": "#55635C",
    "line": "#D6DED6",
-   "navy": "#1E7A5A",
+   "navy": "#216B52",
    "navy-ink": "#FFFFFF",
-   "accent": "#C83F25",
-   "gold": "#F2B134",
+   "accent": "#BF4226",
+   "gold": "#FFC857",
    "gold-ink": "#8A5A0B",
    "sage": "#2F9A6A",
    "blush": "#FBEFE0",
    "teal": "#1B8A9A",
    "plum": "#7A3FA0",
    "rose": "#D1366F",
-   "jp": "#1E7A5A",
-   "jp-soft": "#DDF3E6",
-   "eu": "#C83F25",
+   "coral": "#EF7965",
+   "jp": "#216B52",
+   "jp-soft": "#DDEFE6",
+   "eu": "#BF4226",
    "eu-soft": "#FBE3DC",
-   "sk": "#2F5FCB",
-   "sk-soft": "#E0E8FB",
-   "pattern": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='%231E7A5A' opacity='.12'%3E%3Ccircle cx='8' cy='8' r='1.5'/%3E%3Ccircle cx='8' cy='24' r='1.5'/%3E%3Ccircle cx='8' cy='40' r='1.5'/%3E%3Ccircle cx='8' cy='56' r='1.5'/%3E%3Ccircle cx='24' cy='8' r='1.5'/%3E%3Ccircle cx='24' cy='24' r='1.5'/%3E%3Ccircle cx='24' cy='40' r='1.5'/%3E%3Ccircle cx='24' cy='56' r='1.5'/%3E%3Ccircle cx='40' cy='8' r='1.5'/%3E%3Ccircle cx='40' cy='24' r='1.5'/%3E%3Ccircle cx='40' cy='40' r='1.5'/%3E%3Ccircle cx='40' cy='56' r='1.5'/%3E%3Ccircle cx='56' cy='8' r='1.5'/%3E%3Ccircle cx='56' cy='24' r='1.5'/%3E%3Ccircle cx='56' cy='40' r='1.5'/%3E%3Ccircle cx='56' cy='56' r='1.5'/%3E%3C/g%3E%3C/svg%3E\")"
+   "sk": "#2A64A3",
+   "sk-soft": "#E3EEF9",
+   "pattern": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='%23216B52' opacity='.12'%3E%3Ccircle cx='8' cy='8' r='1.5'/%3E%3Ccircle cx='8' cy='24' r='1.5'/%3E%3Ccircle cx='8' cy='40' r='1.5'/%3E%3Ccircle cx='8' cy='56' r='1.5'/%3E%3Ccircle cx='24' cy='8' r='1.5'/%3E%3Ccircle cx='24' cy='24' r='1.5'/%3E%3Ccircle cx='24' cy='40' r='1.5'/%3E%3Ccircle cx='24' cy='56' r='1.5'/%3E%3Ccircle cx='40' cy='8' r='1.5'/%3E%3Ccircle cx='40' cy='24' r='1.5'/%3E%3Ccircle cx='40' cy='40' r='1.5'/%3E%3Ccircle cx='40' cy='56' r='1.5'/%3E%3Ccircle cx='56' cy='8' r='1.5'/%3E%3Ccircle cx='56' cy='24' r='1.5'/%3E%3Ccircle cx='56' cy='40' r='1.5'/%3E%3Ccircle cx='56' cy='56' r='1.5'/%3E%3C/g%3E%3C/svg%3E\")"
   },
   "dark": {
    "bg": "#101914",
@@ -88,6 +89,7 @@
    "teal": "#62C3D1",
    "plum": "#C193DD",
    "rose": "#F08AB4",
+   "coral": "#F6A08C",
    "jp": "#7FD1AA",
    "jp-soft": "#1C3127",
    "eu": "#F09A80",
@@ -98,7 +100,7 @@
   }
  },
  "hero": {
-  "text": "The agora was the open square of Athens where citizens traded, voted and were questioned by Socrates. This is yours. Quick questions with an explanation after every answer, scenario practice, a timed challenge and flashcards for the key terms, all across the Democracy in Action unit.",
+  "text": "The agora was the open square of Athens where citizens traded, voted and were questioned by Socrates. This is yours. Quick questions with explanations, scenario practice, a timed challenge and the key terms, across the whole Democracy in Action unit.",
   "img": "gr-athens",
   "alt": "Raphael's fresco The School of Athens, philosophers in debate under a great arch",
   "cap": "Raphael, The School of Athens, 1511. Athenian thinkers arguing in a great hall. Athens is where the word democracy, rule by the people, was born."
