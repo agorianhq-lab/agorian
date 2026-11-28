@@ -767,7 +767,7 @@ footer{margin-top:40px;font-size:13px;color:var(--muted)}
 [data-layout="v2"] .section h2{font-size:26px;display:flex;align-items:center;gap:10px}
 [data-layout="v2"] .section h2::before{content:"";width:10px;height:26px;border-radius:4px;background:linear-gradient(180deg,var(--gold),var(--coral,var(--accent)))}
 @media (min-width:900px){[data-layout="v2"] .topics{grid-template-columns:repeat(3,1fr);gap:12px 16px}[data-layout="v2"] .unit:last-child{grid-column:auto}[data-layout="v2"] .unit:last-child .tlist{grid-template-columns:1fr!important}}
-[data-layout="v2"] .pbgrid{display:grid;grid-template-columns:1fr 1.45fr;gap:14px;align-items:start}
+[data-layout="v2"] .pbgrid{display:grid;grid-template-columns:1fr 1.45fr;gap:14px;align-items:start}[data-layout="v2"] .pbgrid>:only-child{grid-column:1/-1}[data-layout="v2"] .pbgrid>.card{max-width:none}
 @media (max-width:1000px){[data-layout="v2"] .pbgrid{grid-template-columns:1fr}}
 [data-layout="v2"] .badges{grid-template-columns:repeat(6,1fr);gap:8px}
 [data-layout="v2"] .bdg{padding:10px 4px 8px;gap:2px}
