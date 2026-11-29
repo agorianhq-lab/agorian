@@ -1,5 +1,5 @@
 {
- "intro": "Seven scenarios you have not seen, each with four quick questions. Read the scenario twice, answer, then read every explanation.",
+ "intro": "Eleven scenarios you have not seen, each with four quick questions. Read the scenario twice, answer, then read every explanation.",
  "checklistTitle": "Before you answer",
  "checklist": [
   "Read the scenario twice. Note who is deciding and who is affected.",
@@ -373,6 +373,214 @@
      ],
      "a": 0,
      "x": "Permanent residents can work, study and drive. Voting in federal elections, holding an Australian passport and standing for Parliament are for citizens."
+    }
+   ]
+  },
+  {
+   "id": "referendum",
+   "unit": "Democracy and government",
+   "caption": "Scenario 8. Did the referendum pass?",
+   "text": "Australians vote on a proposal to change the Constitution so that federal elections are held every four years instead of every three. The count is finished. Across the whole country, 53 per cent voted Yes. By state and territory, the Yes vote was: New South Wales 55 per cent, Victoria 57 per cent, Queensland 46 per cent, Western Australia 44 per cent, South Australia 51 per cent, Tasmania 48 per cent, the Australian Capital Territory 60 per cent and the Northern Territory 52 per cent.",
+   "qs": [
+    {
+     "q": "Did the proposal succeed?",
+     "o": [
+      "No. A national majority voted Yes, but only three of the six states did, and a change needs a majority of states as well",
+      "Yes. More than half of all Australians voted Yes",
+      "Yes. Five of the eight states and territories voted Yes",
+      "No. A referendum needs at least 60 per cent of the national vote"
+     ],
+     "a": 0,
+     "x": "A referendum needs a double majority: a majority of voters nationally and a majority of voters in at least four of the six states. Only New South Wales, Victoria and South Australia voted Yes, so the proposal failed despite the national result."
+    },
+    {
+     "q": "Why do the ACT and Northern Territory results not count toward the majority of states?",
+     "o": [
+      "They are territories, so their votes count only in the national total",
+      "Fewer people live there, so their votes are worth less",
+      "Territory residents are not allowed to vote in referendums",
+      "Their votes were counted after the result was announced"
+     ],
+     "a": 0,
+     "x": "Territory voters take part and their votes are included in the national figure, but the second majority is counted among the six states only. Every vote is worth the same wherever it is cast."
+    },
+    {
+     "q": "Who had to vote?",
+     "o": [
+      "Every enrolled Australian citizen aged 18 or over, because voting at a referendum is compulsory, like an election",
+      "Only citizens who had voted at the last federal election",
+      "Anyone living in Australia, including visitors and permanent residents",
+      "Only people who had read the proposed change"
+     ],
+     "a": 0,
+     "x": "Referendums use the same electoral roll as elections. Enrolment and voting are compulsory for citizens aged 18 and over, whether or not they have studied the proposal."
+    },
+    {
+     "q": "What does this result show about Australia's Constitution?",
+     "o": [
+      "It is deliberately hard to change, because a change needs support across the states and not just a national majority",
+      "It can be changed by Parliament if a referendum fails",
+      "A referendum only advises the government, which then decides",
+      "It cannot be changed at all"
+     ],
+     "a": 0,
+     "x": "The double majority was built in so that one or two populous states cannot change the rules for everyone. Most referendums in Australian history have failed, and this one failed for the same reason."
+    }
+   ]
+  },
+  {
+   "id": "floods",
+   "unit": "Democracy and government",
+   "caption": "Scenario 9. Who does what after the floods?",
+   "text": "Heavy rain floods the town of Bellbrook. In the first week, Army helicopters lift stranded families to safety and the Australian Government announces a disaster payment for people who have lost their homes. The state government reopens the flooded highway, sends extra doctors to the hospital and closes two schools for repairs. Bellbrook council clears mud from the local streets, opens the library as a relief centre and collects ruined furniture from the kerb. A month later, the state parliament passes a law requiring new houses in flood zones to be built higher, and a federal minister is questioned in Parliament about how slowly the disaster payment reached people.",
+   "qs": [
+    {
+     "q": "Which detail shows the federal government acting within its own responsibilities?",
+     "o": [
+      "The Army helicopters and the disaster payment",
+      "Reopening the flooded highway",
+      "Collecting ruined furniture from the kerb",
+      "Closing two schools for repairs"
+     ],
+     "a": 0,
+     "x": "Defence and national payments to people in need are federal responsibilities. Roads, schools and kerbside collection belong to the other two levels."
+    },
+    {
+     "q": "Why was it the state government, and not the council, that reopened the highway and sent doctors?",
+     "o": [
+      "Main roads, hospitals and schools are state responsibilities",
+      "The council had run out of money for the week",
+      "The federal government ordered the state to do it",
+      "Councils are not allowed to act during a disaster"
+     ],
+     "a": 0,
+     "x": "Each level has its own areas. The state runs the big services that cover the whole state, such as highways, public hospitals and government schools. Councils look after local streets and local services."
+    },
+    {
+     "q": "The council's work in the scenario shows that the role of local government is to…",
+     "o": [
+      "provide local services for its own area, using powers given to it by the state",
+      "make laws that apply across the whole state",
+      "collect income tax to pay for the clean-up",
+      "take command of the Army in an emergency"
+     ],
+     "a": 0,
+     "x": "Local councils are created by state governments and look after local matters: local streets, libraries, parks and waste. They cannot make state laws, levy income tax or direct the defence force."
+    },
+    {
+     "q": "The federal minister being questioned in Parliament is an example of…",
+     "o": [
+      "accountability: the government explaining its decisions and answering for them",
+      "the separation of state and federal powers",
+      "the judiciary checking the executive",
+      "a referendum on the disaster payment"
+     ],
+     "a": 0,
+     "x": "Accountability means a government must explain and justify what it did and can be questioned about it. Question time in Parliament is one of the main ways that happens."
+    }
+   ]
+  },
+  {
+   "id": "scooters",
+   "unit": "Laws and justice",
+   "caption": "Scenario 10. Is the helmet law effective?",
+   "text": "Westhaven's parliament passes a law: anyone riding an electric scooter must wear a helmet and must not ride on footpaths. It starts on 1 July. The government runs television and social-media ads explaining the law, and the rules are printed on a sign at every scooter hire station. Police can fine any rider they see without a helmet. In the first six months, scooter head injuries treated at the main hospital fall from 60 to 35. Some riders complain that the footpath rule is confusing, because the law does not say what counts as a footpath and shared paths look the same. In January, parliament amends the law to list exactly which paths are covered.",
+   "qs": [
+    {
+     "q": "Which detail shows that the law is known?",
+     "o": [
+      "The ads and the signs at every hire station",
+      "Police can fine riders without a helmet",
+      "Head injuries fell from 60 to 35",
+      "Parliament amended the law in January"
+     ],
+     "a": 0,
+     "x": "A law is known when the people it applies to have been told about it. Advertising and signs at the point where people hire a scooter do exactly that."
+    },
+    {
+     "q": "When riders complained about the word footpath, which characteristic of an effective law were they questioning?",
+     "o": [
+      "Clear and understood",
+      "Enforceable",
+      "Stable",
+      "Reflects society's values"
+     ],
+     "a": 0,
+     "x": "If people cannot tell which paths the rule covers, they cannot be sure how to obey it. That is a problem of clarity, and it was fixed by listing the paths."
+    },
+    {
+     "q": "What is the strongest evidence that the helmet rule is working?",
+     "o": [
+      "Head injuries fell from 60 to 35 in six months",
+      "The law started on 1 July",
+      "Police can issue fines",
+      "The law was advertised on television"
+     ],
+     "a": 0,
+     "x": "An effective law achieves its purpose. The purpose of a helmet rule is fewer head injuries, and the hospital figures show that happening. The other details describe how the law works, not whether it works."
+    },
+    {
+     "q": "Does the January amendment make the law less stable?",
+     "o": [
+      "No. A law should be stable but able to change when a problem is found, and one clear improvement keeps it stable overall",
+      "Yes. Any change to a law makes it unstable",
+      "Yes. Riders can no longer be sure what the law says",
+      "No. Laws can be changed as often as parliament likes without affecting stability"
+     ],
+     "a": 0,
+     "x": "Stable means people can rely on the law from day to day. One amendment that makes the rule clearer, after six months, strengthens the law. Constant or confusing changes would weaken it."
+    }
+   ]
+  },
+  {
+   "id": "mural",
+   "unit": "Citizens and participation",
+   "caption": "Scenario 11. Whose story is it?",
+   "text": "Yarrabee council is painting a mural on the town hall called Our Story and has asked residents for ideas. An Aboriginal elder asks for the river and the scar trees, to show that her people have cared for this Country for tens of thousands of years. A family who arrived from Vietnam by boat in 1980 asks for that boat, and for the restaurant they opened in the main street. The historical society asks for the Federation celebrations held in the town in 1901. The football club asks for its 1965 premiership team. A Year 8 student suggests the mural should be shaped like a map of Australia, with every idea inside it.",
+   "qs": [
+    {
+     "q": "What does the elder's request show about Australia's national identity?",
+     "o": [
+      "It includes a history that began tens of thousands of years before British colonisation",
+      "It began at Federation in 1901",
+      "Only citizens can contribute to it",
+      "It is mostly about sport"
+     ],
+     "a": 0,
+     "x": "First Nations peoples have lived on and cared for Country for at least 65,000 years. The scar trees and the river are evidence of that history, which is part of the nation's story."
+    },
+    {
+     "q": "The family's boat and restaurant are an example of…",
+     "o": [
+      "migration adding new stories to the community while sharing in it",
+      "people having to give up their traditions to belong",
+      "citizenship being granted by a council",
+      "a change to the Constitution"
+     ],
+     "a": 0,
+     "x": "Migration has made Australia a multicultural society. The family kept its own story, the boat, and added to the town's shared life, the restaurant. Belonging did not require giving anything up."
+    },
+    {
+     "q": "Why can four such different ideas belong in one mural called Our Story?",
+     "o": [
+      "National identity is made up of many different experiences held together by shared values",
+      "The council has chosen the one correct version of the town's history",
+      "Everyone in Yarrabee has the same background",
+      "The Constitution lists what a mural must show"
+     ],
+     "a": 0,
+     "x": "Australians experience and express national identity differently. What holds the stories together is a set of shared values, such as respect, fairness and a fair go, which the student's map idea captures."
+    },
+    {
+     "q": "What does the 1901 scene show?",
+     "o": [
+      "Federation, when the colonies joined to form one nation under the Constitution",
+      "The arrival of the First Fleet",
+      "Australia becoming a republic",
+      "The first citizenship ceremony"
+     ],
+     "a": 0,
+     "x": "On 1 January 1901 the six colonies federated as the Commonwealth of Australia and the Constitution came into effect. The First Fleet arrived in 1788, and Australia has never become a republic."
     }
    ]
   }
